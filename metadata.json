@@ -1,0 +1,6 @@
+{
+  "name": "KRUNCH KING (K²)",
+  "description": "KRUNCH KING (K²) — Rule Your Hunger. Taste the Crunch. Fresh fast-food burgers, crispy zinger, loaded fries, pasta, wraps, and online WhatsApp ordering in Tarzan Chowk, Jhang, Punjab, Pakistan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
